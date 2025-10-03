@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "570709888334",
+    "firebase_url": "https://fir-crud-bafc6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fir-crud-bafc6",
+    "storage_bucket": "fir-crud-bafc6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570709888334:android:8fbf05aeeb8ce83705e21f",
+        "android_client_info": {
+          "package_name": "com.firebasecrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnZxRx4ZVS8n26pyCJhcN2cK2CvgkBR9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
